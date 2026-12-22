@@ -1,3 +1,6 @@
+Tên : Lâm Chấn Hưng
+MSSV : 237267
+Lớp : DH23TIN09
 # 🏋️ Hệ Thống Quản Lý Phòng Gym & Tư Vấn Dinh Dưỡng (HunLam Gym)
 
 Ứng dụng Desktop được phát triển bằng **Java Swing** và cơ sở dữ liệu **SQLite**, hỗ trợ số hóa toàn diện quy trình vận hành phòng tập thể hình kết hợp tính toán chỉ số sức khỏe và thực đơn dinh dưỡng cá nhân hóa.
